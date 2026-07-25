@@ -8,7 +8,7 @@ A full-stack quantitative finance and data science web platform built with Pytho
 
 ## 🌐 Live Web Application
 
-> **Live Interactive Web Application**: [https://optionpricingandriskanalysisdashboard.streamlit.app/](https://optionpricingandriskanalysisdashboard.streamlit.app/)
+> **Live Interactive Web Dashboard**: [https://optionpricingandriskanalysisdashboard.streamlit.app/](https://optionpricingandriskanalysisdashboard.streamlit.app/)
 
 ---
 
@@ -44,22 +44,30 @@ A full-stack quantitative finance and data science web platform built with Pytho
 
 ## 🚀 Quick Start Guide
 
-### 1. Installation
+### Option A: Access Live Online Dashboard (No Installation Required)
+Open your browser directly at:
+**[https://optionpricingandriskanalysisdashboard.streamlit.app/](https://optionpricingandriskanalysisdashboard.streamlit.app/)**
+
+---
+
+### Option B: Run Locally on Your Machine
+
+#### 1. Install Dependencies
 ```bash
 cd options_pricing_dashboard
 py -m pip install -r requirements.txt
 ```
 
-### 2. Run Unit Test Suite
+#### 2. Run Unit Test Suite
 ```bash
 py -m unittest discover tests
 ```
 
-### 3. Launch Local Streamlit Dashboard
+#### 3. Launch Local Streamlit Dashboard
 ```bash
 py -m streamlit run app.py
 ```
-Open your browser at `http://localhost:8501`.
+Then open your local browser at `http://localhost:8501`.
 
 ---
 
