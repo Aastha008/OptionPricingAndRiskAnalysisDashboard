@@ -1,6 +1,15 @@
 # Options Pricing & Risk Analytics Dashboard
 
-A full-stack quantitative finance and data science web application built with Python and Streamlit. This project bridges financial engineering mathematics with data science and interactive data visualization.
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io)
+
+A full-stack quantitative finance and data science web platform built with Python, SciPy, NumPy, Plotly, and Streamlit. This project bridges financial engineering mathematics with data science, econometrics, and interactive data visualization.
+
+---
+
+## 🌐 Live Web Application
+
+> **Live Demo**: [Deploy on Streamlit Community Cloud](https://share.streamlit.io)
+> *(Connect your GitHub repository `options-pricing-risk-dashboard` on Streamlit Cloud to generate your live public app link).*
 
 ---
 
@@ -38,7 +47,7 @@ A full-stack quantitative finance and data science web application built with Py
 
 ### 1. Installation
 ```bash
-cd C:\Users\hp\.gemini\antigravity\scratch\options_pricing_dashboard
+cd options_pricing_dashboard
 py -m pip install -r requirements.txt
 ```
 
@@ -47,11 +56,11 @@ py -m pip install -r requirements.txt
 py -m unittest discover tests
 ```
 
-### 3. Launch Streamlit Dashboard
+### 3. Launch Local Streamlit Dashboard
 ```bash
 py -m streamlit run app.py
 ```
-Open your browser at `http://localhost:8501` to access the interactive web application.
+Open your browser at `http://localhost:8501`.
 
 ---
 
