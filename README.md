@@ -1,6 +1,6 @@
 # Options Pricing & Risk Analytics Dashboard
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://optionpricingandriskanalysisdashboard.streamlit.app/)
 
 A full-stack quantitative finance and data science web platform built with Python, SciPy, NumPy, Plotly, and Streamlit. This project bridges financial engineering mathematics with data science, econometrics, and interactive data visualization.
 
@@ -8,8 +8,7 @@ A full-stack quantitative finance and data science web platform built with Pytho
 
 ## 🌐 Live Web Application
 
-> **Live Demo**: [Deploy on Streamlit Community Cloud](https://share.streamlit.io)
-> *(Connect your GitHub repository `options-pricing-risk-dashboard` on Streamlit Cloud to generate your live public app link).*
+> **Live Interactive Web Application**: [https://optionpricingandriskanalysisdashboard.streamlit.app/](https://optionpricingandriskanalysisdashboard.streamlit.app/)
 
 ---
 
